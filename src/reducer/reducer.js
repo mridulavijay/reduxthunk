@@ -17,7 +17,7 @@ const todoSlice=createSlice({
     extraReducers:builder=>{
         builder
         .addCase(fetchTodos.pending,(state,action)=>{
-            state.status='loading'
+            state.status='Waiting for response'
         })
         .addCase(fetchTodos.fulfilled,(state,action)=>{
             state.entities.push(action.payload)
